@@ -17,3 +17,15 @@ Requer Python 3.11 ou superior.
   disponibilizar informações sobre a cota.
 - A [referência da API (em inglês)](https://bernardoow.github.io/fastapi-ratelimits/reference/)
   documenta a interface pública da biblioteca.
+
+## Créditos
+
+O `fastapi-ratelimits` foi inspirado no [SlowAPI](https://github.com/laurentS/slowapi),
+que surgiu como uma adaptação do Flask-Limiter. Enquanto o SlowAPI usa
+decoradores seguindo o modelo do Flask, este projeto foi criado para seguir as
+convenções do FastAPI e adota seu sistema nativo de injeção de dependências
+(`Depends`) como princípio de design. Isso facilita a composição dos limites de
+requisições e permite reutilizar dependências da aplicação, como autenticação e
+regras de cotas dinâmicas. Assim como o SlowAPI, este projeto usa a biblioteca
+[limits](https://github.com/alisaifee/limits), que implementa os algoritmos de
+limitação de requisições e os backends de armazenamento.
